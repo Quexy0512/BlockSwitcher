@@ -1,0 +1,19 @@
+
+{
+  "schemaVersion": 1,
+  "id": "blockswitcher",
+  "version": "${version}",
+  "name": "BlockSwitcher",
+  "description": "Client-side visual block replacement mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.blockswitcher.BlockSwitcherClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "*",
+    "java": ">=25"
+  }
+}
